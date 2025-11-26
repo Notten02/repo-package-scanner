@@ -1,0 +1,16 @@
+# GitHub token - DO NOT COMMIT
+token.txt
+
+# Scan results
+scan-results.json
+vulnerable-repos.txt
+
+#scv's
+*.csv
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
